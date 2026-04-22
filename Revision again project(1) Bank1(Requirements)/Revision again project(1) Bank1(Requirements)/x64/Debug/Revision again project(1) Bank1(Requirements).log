@@ -1,0 +1,5 @@
+﻿  Source.cpp
+E:\course 8\Revision again project(1) Bank1(Requirements)\Revision again project(1) Bank1(Requirements)\Source.cpp(29,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+E:\course 8\Revision again project(1) Bank1(Requirements)\Revision again project(1) Bank1(Requirements)\Source.cpp(409): warning C4715: 'updateclientByAccountnumber': not all control paths return a value
+E:\course 8\Revision again project(1) Bank1(Requirements)\Revision again project(1) Bank1(Requirements)\Source.cpp(369): warning C4715: 'deleteclientByAccountnumber': not all control paths return a value
+  Revision again project(1) Bank1(Requirements).vcxproj -> E:\course 8\Revision again project(1) Bank1(Requirements)\x64\Debug\Revision again project(1) Bank1(Requirements).exe

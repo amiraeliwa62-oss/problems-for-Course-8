@@ -1,0 +1,4 @@
+﻿  Source.cpp
+E:\course 8\Project3\Project3\Source.cpp(14,13): error C3861: 'readday': identifier not found
+E:\course 8\Project3\Project3\Source.cpp(15,15): error C3861: 'readMonth': identifier not found
+E:\course 8\Project3\Project3\Source.cpp(16,14): error C3861: 'readyear': identifier not found

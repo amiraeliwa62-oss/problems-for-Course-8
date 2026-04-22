@@ -1,0 +1,4 @@
+﻿  Source.cpp
+E:\course 8\Problem(57) Compare Date Function\Problem(57) Compare Date Function\Source.cpp(107,5): error C2059: syntax error: 'else'
+E:\course 8\Problem(57) Compare Date Function\Problem(57) Compare Date Function\Source.cpp(108,2): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Problem(57) Compare Date Function\Problem(57) Compare Date Function\Source.cpp(111,2): error C2181: illegal else without matching if

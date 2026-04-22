@@ -1,0 +1,15 @@
+﻿  Source.cpp
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(30,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(649,2): error C2365: 'eDeposit': redefinition; previous definition was 'enumerator'
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(640): message : see declaration of 'eDeposit'
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(731,32): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(732,2): error C3861: 'performQuickwithdraw': identifier not found
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(742,24): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(752,40): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(754,2): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(775,15): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(785,40): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(787,2): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(825,40): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(826,2): error C2065: 'currentclient': undeclared identifier
+E:\course 8\ATM system(project 2) from course 8\ATM system(project 2) from course 8\Source.cpp(837,32): error C2065: 'currentclient': undeclared identifier

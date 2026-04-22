@@ -1,0 +1,7 @@
+﻿  Source.cpp
+E:\course 8\Part 2 from Project course 7(Bank)\Part 2 from Project course 7(Bank)\Source.cpp(30,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+E:\course 8\Part 2 from Project course 7(Bank)\Part 2 from Project course 7(Bank)\Source.cpp(603,25): warning C4552: '-': result of expression not used
+E:\course 8\Part 2 from Project course 7(Bank)\Part 2 from Project course 7(Bank)\Source.cpp(385): warning C4715: 'deleteclientByAccountnumber': not all control paths return a value
+E:\course 8\Part 2 from Project course 7(Bank)\Part 2 from Project course 7(Bank)\Source.cpp(425): warning C4715: 'updateclientByAccountnumber': not all control paths return a value
+E:\course 8\Part 2 from Project course 7(Bank)\Part 2 from Project course 7(Bank)\Source.cpp(536): warning C4715: 'Depositscreen': not all control paths return a value
+  Part 2 from Project course 7(Bank).vcxproj -> E:\course 8\Part 2 from Project course 7(Bank)\x64\Debug\Part 2 from Project course 7(Bank).exe

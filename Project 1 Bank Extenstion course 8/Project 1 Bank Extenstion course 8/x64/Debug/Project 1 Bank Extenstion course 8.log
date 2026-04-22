@@ -1,0 +1,134 @@
+﻿  Source.cpp
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9,8): error C2146: syntax error: missing ';' before identifier 'currentuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(17,28): error C2065: 'enmainmenuepermissions': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(17,52): error C2146: syntax error: missing ')' before identifier 'permission'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(46,30): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(78,33): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(78,1): error C2086: 'int stuser': redefinition
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(78,10): error C2146: syntax error: missing ';' before identifier 'convertuserlinetorecord'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(79,1): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(79,1): error C2447: '{': missing function header (old-style formal list?)
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(105,39): error C2146: syntax error: missing ')' before identifier 'user'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(106,1): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(106,1): error C2447: '{': missing function header (old-style formal list?)
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(148,2): error C2923: 'std::vector': 'stuser' is not a valid template type argument for parameter '_Ty'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(148,2): error C2976: 'std::vector': too few template arguments
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(148,16): error C2133: 'vuser': unknown size
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(148,16): error C2512: 'std::vector': no appropriate default constructor available
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480,1): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(157,10): error C2146: syntax error: missing ';' before identifier 'user'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(157,10): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(161,4): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(161,11): error C3861: 'convertuserlinetorecord': identifier not found
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(163,9): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(229,25): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(229,49): error C2065: 'plistclients': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(238,25): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(238,49): error C2065: 'paddnewclient': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(245,25): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(245,49): error C2065: 'pdeleteclient': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(253,25): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(253,49): error C2065: 'pupdateclient': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(261,25): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(261,49): error C2065: 'pfindclient': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(270,25): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(270,49): error C2065: 'ptransactions': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(278,25): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(278,49): error C2065: 'pmanageusers': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(285,19): error C4430: missing type specifier - int assumed. Note: C++ does not support default-int
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(285,1): error C2086: 'int stuser': redefinition
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(285,8): error C2146: syntax error: missing ';' before identifier 'Readnewuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(286,1): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(286,1): error C2447: '{': missing function header (old-style formal list?)
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(336,1): error C2923: 'std::vector': 'stuser' is not a valid template type argument for parameter '_Ty'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(336,1): error C2976: 'std::vector': too few template arguments
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(337,1): error C2079: 'LoaduserDatafromfile' uses undefined class 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(338,2): error C2923: 'std::vector': 'stuser' is not a valid template type argument for parameter '_Ty'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(338,2): error C2976: 'std::vector': too few template arguments
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(338,16): error C2133: 'vuser': unknown size
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(338,16): error C2512: 'std::vector': no appropriate default constructor available
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480,1): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(346,10): error C2146: syntax error: missing ';' before identifier 'user'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(346,10): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(350,4): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(350,11): error C3861: 'convertuserlinetorecord': identifier not found
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(352,20): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(357,14): error C2440: 'return': cannot convert from 'std::vector' to 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(357,14): message : Cannot copy construct class 'std::vector' due to ambiguous copy constructors or no available copy constructor
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(370,6): error C2182: 'printuserrecordline': this use of 'void' is not valid
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(370,33): error C2146: syntax error: missing ')' before identifier 'user'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(371,1): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(371,1): error C2447: '{': missing function header (old-style formal list?)
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(402,6): error C2374: 'checkAccessPermission': redefinition; multiple initialization
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(17): message : see declaration of 'checkAccessPermission'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(402,28): error C2065: 'enmainmenuepermissions': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(402,52): error C2146: syntax error: missing ')' before identifier 'permission'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(403,1): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(403,1): error C2447: '{': missing function header (old-style formal list?)
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(422,29): error C2653: 'enmainmenuepermissions': is not a class or namespace name
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(422,53): error C2065: 'plistclients': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(467,2): error C2923: 'std::vector': 'stuser' is not a valid template type argument for parameter '_Ty'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(467,2): error C2976: 'std::vector': too few template arguments
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(467,59): error C2514: 'std::vector': class template cannot be constructed
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(469,54): error C2662: 'allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type std::vector<_Ty,_Alloc>::size(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(469,54): message : Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(469,42): message : Conversion requires a second user-defined-conversion operator or constructor
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(1713,39): message : see declaration of 'std::vector<_Ty,_Alloc>::size'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(483,5): error C2662: 'allocator_traits<allocator_traits<_Alloc>::rebind_alloc<_Ty>>::size_type std::vector<_Ty,_Alloc>::size(void) noexcept const': cannot convert 'this' pointer from 'std::vector' to 'const std::vector<_Ty,_Alloc> &'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(483,5): message : Reason: cannot convert from 'std::vector' to 'const std::vector<_Ty,_Alloc>'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(483,6): message : Conversion requires a second user-defined-conversion operator or constructor
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(1713,39): message : see declaration of 'std::vector<_Ty,_Alloc>::size'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(491,17): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(491,21): error C2143: syntax error: missing ';' before ':'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(491,28): error C2143: syntax error: missing ';' before ')'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(491,28): error C2451: a conditional expression of type 'std::vector' is not valid
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(491,22): message : No user-defined-conversion operator available that can perform this conversion, or the operator cannot be called
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(493,24): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(519,6): error C2182: 'printusercard': this use of 'void' is not valid
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(519,27): error C2146: syntax error: missing ')' before identifier 'user'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(520,1): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(520,1): error C2447: '{': missing function header (old-style formal list?)
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(548,42): error C2923: 'std::vector': 'stuser' is not a valid template type argument for parameter '_Ty'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(548,42): error C2976: 'std::vector': too few template arguments
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(548,66): error C2061: syntax error: identifier 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(550,14): error C2146: syntax error: missing ';' before identifier 'U'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(550,16): error C2143: syntax error: missing ';' before ':'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(550,16): error C2143: syntax error: missing ')' before ':'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(550,16): error C2059: syntax error: ':'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(550,24): error C2059: syntax error: ')'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(551,2): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(552,7): error C2065: 'U': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(554,4): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(554,11): error C2065: 'U': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(562,70): error C2061: syntax error: identifier 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(564,2): error C2923: 'std::vector': 'stuser' is not a valid template type argument for parameter '_Ty'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(9): message : see declaration of 'stuser'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(564,2): error C2976: 'std::vector': too few template arguments
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(564,59): error C2514: 'std::vector': class template cannot be constructed
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.32.31326\include\vector(480): message : see declaration of 'std::vector'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(566,14): error C2146: syntax error: missing ';' before identifier 'U'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(566,16): error C2143: syntax error: missing ';' before ':'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(566,16): error C2143: syntax error: missing ')' before ':'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(566,16): error C2059: syntax error: ':'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(566,24): error C2059: syntax error: ')'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(567,2): error C2143: syntax error: missing ';' before '{'
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(568,7): error C2065: 'U': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(568,33): error C2065: 'U': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(570,4): error C2065: 'user': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(570,11): error C2065: 'U': undeclared identifier
+E:\course 8\Project 1 Bank Extenstion course 8\Project 1 Bank Extenstion course 8\Source.cpp(570,12): fatal error C1003: error count exceeds 100; stopping compilation

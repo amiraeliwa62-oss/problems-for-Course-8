@@ -1,0 +1,6 @@
+﻿  Source.cpp
+E:\course 8\Problem(16) Increase Date By one day\Problem(16) Increase Date By one day\Source.cpp(100,3): error C2065: 'date': undeclared identifier
+E:\course 8\Problem(16) Increase Date By one day\Problem(16) Increase Date By one day\Source.cpp(100,29): error C2065: 'date': undeclared identifier
+E:\course 8\Problem(16) Increase Date By one day\Problem(16) Increase Date By one day\Source.cpp(101,46): error C2065: 'date': undeclared identifier
+E:\course 8\Problem(16) Increase Date By one day\Problem(16) Increase Date By one day\Source.cpp(101,65): error C2065: 'date': undeclared identifier
+E:\course 8\Problem(16) Increase Date By one day\Problem(16) Increase Date By one day\Source.cpp(101,86): error C2065: 'date': undeclared identifier

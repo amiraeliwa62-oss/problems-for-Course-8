@@ -1,0 +1,5 @@
+﻿  Source.cpp
+E:\course 8\Problem(65) Format Date\Problem(65) Format Date\Source.cpp(26,34): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+E:\course 8\Problem(65) Format Date\Problem(65) Format Date\Source.cpp(55,38): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+E:\course 8\Problem(65) Format Date\Problem(65) Format Date\Source.cpp(61,36): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  Problem(65) Format Date.vcxproj -> E:\course 8\Problem(65) Format Date\x64\Debug\Problem(65) Format Date.exe
